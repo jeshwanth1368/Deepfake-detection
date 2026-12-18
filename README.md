@@ -1,3 +1,9 @@
+---
+title: Deepfake Detection
+sdk: docker
+app_port: 7860
+---
+
 # Veriscope 2
 
 Doomsnight 2026 · Tier 3 · Problem 04 · Multimodal misinformation and deepfake screening
