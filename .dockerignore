@@ -1,0 +1,9 @@
+.git/
+models/
+packages/
+runtime/
+__pycache__/
+*.pyc
+*.part
+.venv/
+venv/

@@ -1,0 +1,12 @@
+# Downloaded/extracted at setup time via setup_models.py and manifest.json
+models/
+packages/
+runtime/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.part
+.venv/
+venv/
+.env

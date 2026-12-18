@@ -1,0 +1,66 @@
+{
+  "models/preprocessor_config.json": [
+    "https://huggingface.co/onnx-community/Deep-Fake-Detector-v2-Model-ONNX/resolve/main/preprocessor_config.json",
+    "ae9bb157b9629887cc74913a4e7c12c9308f374f0930e8072320e8f2e1583c5e"
+  ],
+  "models/model_quantized.onnx": [
+    "https://huggingface.co/onnx-community/Deep-Fake-Detector-v2-Model-ONNX/resolve/main/onnx/model_quantized.onnx",
+    "3519c22b9695f99ddc00821228eeac91239065a90bfbdb4917858b3ec1dcfc42"
+  ],
+  "models/config.json": [
+    "https://huggingface.co/onnx-community/Deep-Fake-Detector-v2-Model-ONNX/resolve/main/config.json",
+    "d4de7306401cddb6101a46c48d167f9d7bae0ce065e28fae2693c983797e64c8"
+  ],
+  "models/nli/tokenizer.json": [
+    "https://huggingface.co/Xenova/mobilebert-uncased-mnli/resolve/main/tokenizer.json",
+    "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  ],
+  "models/nli/model_quantized.onnx": [
+    "https://huggingface.co/Xenova/mobilebert-uncased-mnli/resolve/main/onnx/model_quantized.onnx",
+    "1dc36bc1f41b1d1da9e8f28f69f8dc6fa316410b2cde057756ddfb7083a48021"
+  ],
+  "models/nli/config.json": [
+    "https://huggingface.co/Xenova/mobilebert-uncased-mnli/resolve/main/config.json",
+    "93b1698798a8ff921b49c40d3afa7584342b94b06fde7851d342134eadaf61c7"
+  ],
+  "models/clip/tokenizer.json": [
+    "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/main/tokenizer.json",
+    "f7f3b7af117d467b58374797691a6438d3e6b9e9cef800dfd5dced7f697a90cd"
+  ],
+  "models/clip/model_quantized.onnx": [
+    "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/main/onnx/model_quantized.onnx",
+    "0898a3facfdb27f0a041e57649b4989cfd094e4a0040d6ae75ed69917dfc7328"
+  ],
+  "models/clip/config.json": [
+    "https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/main/config.json",
+    "493ef57ff783e42d1530c91b53469b7fdf8db8a9c1408e86998fcb7899a4f495"
+  ],
+  "models/multi/tokenizer.json": [
+    "https://huggingface.co/onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX/resolve/main/tokenizer.json",
+    "ac9bd80d04d21b4df95917bdf7c750cbea28acc30a4462c76ca2b9c86d371863"
+  ],
+  "models/multi/model_quantized.onnx": [
+    "https://huggingface.co/onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX/resolve/main/onnx/model_quantized.onnx",
+    "f1920d10296efd121a601b2161e8de9fa0c934a6c0331cd1764fd09a06a83041"
+  ],
+  "models/multi/config.json": [
+    "https://huggingface.co/onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX/resolve/main/config.json",
+    "14877ff8e4699989ef08bed8fa570a803e1caef0cc0a35cb4372856deabba958"
+  ],
+  "models/audio/preprocessor_config.json": [
+    "https://huggingface.co/Tamarillo/voice-deepfake-guard-tiny-en/resolve/main/preprocessor_config.json",
+    "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+  ],
+  "models/audio/model_quantized.onnx": [
+    "https://huggingface.co/Tamarillo/voice-deepfake-guard-tiny-en/resolve/main/onnx/model_quantized.onnx",
+    "061edaa562809980ca2cf0034ad05e77378a14512f58d5efcfb64d5ff19eebdd"
+  ],
+  "models/audio/config.json": [
+    "https://huggingface.co/Tamarillo/voice-deepfake-guard-tiny-en/resolve/main/config.json",
+    "8a03b3c707cd0b5c8814c06d33e6c52c2ebadc1feb35e69488c0e23415bc524f"
+  ],
+  "models/speech/model_quantized.onnx": [
+    "https://raw.githubusercontent.com/snakers4/silero-vad/master/src/silero_vad/data/silero_vad.onnx",
+    "f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31"
+  ]
+}

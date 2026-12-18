@@ -1,0 +1,70 @@
+{
+  "av-16.1.0-cp312-cp312-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/c8/b9/275df9607f7fb44317ccb1d4be74827185c0d410f52b6e2cd770fe209118/av-16.1.0-cp312-cp312-win_amd64.whl",
+    "f49243b1d27c91cd8c66fdba90a674e344eb8eb917264f36117bf2b6879118fd"
+  ],
+  "tokenizers-0.22.2-cp39-abi3-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/65/71/0670843133a43d43070abeb1949abfdef12a86d490bea9cd9e18e37c5ff7/tokenizers-0.22.2-cp39-abi3-win_amd64.whl",
+    "c9ea31edff2968b44a88f97d784c2f16dc0729b8b143ed004699ebca91f05c48"
+  ],
+  "pillow-12.1.1-cp312-cp312-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/3d/17/688626d192d7261bbbf98846fc98995726bddc2c945344b65bec3a29d731/pillow-12.1.1-cp312-cp312-win_amd64.whl",
+    "21329ec8c96c6e979cd0dfd29406c40c1d52521a90544463057d2aaa937d66a6"
+  ],
+  "numpy-2.3.5-cp312-cp312-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/2d/57/8aeaf160312f7f489dea47ab61e430b5cb051f59a98ae68b7133ce8fa06a/numpy-2.3.5-cp312-cp312-win_amd64.whl",
+    "86945f2ee6d10cdfd67bcb4069c1662dd711f7e2a4343db5cecec06b87cf31aa"
+  ],
+  "onnxruntime-1.24.3-cp312-cp312-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/71/5f/eaabc5699eeed6a9188c5c055ac1948ae50138697a0428d562ac970d7db5/onnxruntime-1.24.3-cp312-cp312-win_amd64.whl",
+    "44ea708c34965439170d811267c51281d3897ecfc4aa0087fa25d4a4c3eb2e4a"
+  ],
+  "flask-3.1.3-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/7f/9c/34f6962f9b9e9c71f6e5ed806e0d0ff03c9d1b0b2340088a0cf4bce09b18/flask-3.1.3-py3-none-any.whl",
+    "f4bcbefc124291925f1a26446da31a5178f9483862233b23c0c96a20701f670c"
+  ],
+  "protobuf-6.33.5-cp310-abi3-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/55/75/bb9bc917d10e9ee13dee8607eb9ab963b7cf8be607c46e7862c748aa2af7/protobuf-6.33.5-cp310-abi3-win_amd64.whl",
+    "3093804752167bcab3998bec9f1048baae6e29505adaf1afd14a37bddede533c"
+  ],
+  "packaging-26.0-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/b7/b9/c538f279a4e237a006a2c98387d081e9eb060d203d8ed34467cc0f0b9b53/packaging-26.0-py3-none-any.whl",
+    "b36f1fef9334a5588b4166f8bcd26a14e521f2b55e6b9de3aaa80d3ff7a37529"
+  ],
+  "flatbuffers-25.12.19-py2.py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/e8/2d/d2a548598be01649e2d46231d151a6c56d10b964d94043a335ae56ea2d92/flatbuffers-25.12.19-py2.py3-none-any.whl",
+    "7634f50c427838bb021c2d66a3d1168e9d199b0607e6329399f04846d42e20b4"
+  ],
+  "colorama-0.4.6-py2.py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+    "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+  ],
+  "werkzeug-3.1.6-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/4d/ec/d58832f89ede95652fd01f4f24236af7d32b70cab2196dfcc2d2fd13c5c2/werkzeug-3.1.6-py3-none-any.whl",
+    "7ddf3357bb9564e407607f988f683d72038551200c704012bb9a4c523d42f131"
+  ],
+  "markupsafe-3.0.3-cp312-cp312-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/aa/5b/bec5aa9bbbb2c946ca2733ef9c4ca91c91b6a24580193e891b5f7dbe8e1e/markupsafe-3.0.3-cp312-cp312-win_amd64.whl",
+    "26a5784ded40c9e318cfc2bdb30fe164bdb8665ded9cd64d500a34fb42067b1c"
+  ],
+  "jinja2-3.1.6-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+    "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+  ],
+  "itsdangerous-2.2.0-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/04/96/92447566d16df59b2a776c0fb82dbc4d9e07cd95062562af01e408583fc4/itsdangerous-2.2.0-py3-none-any.whl",
+    "c6242fc49e35958c8b15141343aa660db5fc54d4f13a1db01a3f5891b98700ef"
+  ],
+  "click-8.3.1-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/98/78/01c019cdb5d6498122777c1a43056ebb3ebfeef2076d9d026bfe15583b2b/click-8.3.1-py3-none-any.whl",
+    "981153a64e25f12d547d3426c367a4857371575ee7ad18df2a6183ab0545b2a6"
+  ],
+  "blinker-1.9.0-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/10/cb/f2ad4230dc2eb1a74edf38f1a38b9b52277f75bef262d8908e60d957e13c/blinker-1.9.0-py3-none-any.whl",
+    "ba0efaa9080b619ff2f3459d1d500c57bddea4a6b424b60a91141db6fd2f08bc"
+  ],
+  "msvc_runtime-14.51.36231-cp312-cp312-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/98/33/be9ef68901200813fc174a06758b4ae48ca4eb58fa783280dd879d5fd048/msvc_runtime-14.51.36231-cp312-cp312-win_amd64.whl",
+    "89f70d1a37bb64164cdb09d02dd82d6b1400e1310be2995b4ed5a9f23efe2222"
+  ]
+}

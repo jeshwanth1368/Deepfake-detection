@@ -1,0 +1,23 @@
+VERISCOPE 2  |  DOOMSNIGHT 2026
+Windows 10 or 11 on a 64-bit Intel or AMD computer
+
+1. Right-click the ZIP and select Extract All. Use a short writable path.
+2. Open the extracted folder. Double-click START_WINDOWS.bat.
+3. Keep the window open. On first use, the launcher downloads about 750 MB
+   of packages and models. Allow around 2 GB of free disk space.
+4. Your browser opens the local app. If it does not, copy the address
+   printed in the terminal. The usual address is http://127.0.0.1:5050
+5. Click Try astronaut demo to test a deliberately incorrect caption.
+   For a new file, click Reset. Select a file, then Analyze evidence.
+
+No API key, paid service or separate Python install is needed on Windows.
+Press Ctrl+C in the terminal to exit. Start the same launcher next time.
+The online search option uses the internet. Other checks work offline
+after setup. Reports may contain personal data and image thumbnails.
+
+If the network fails, retry the launcher. Completed downloads are reused.
+If a file repeatedly fails its checksum, check the publisher before updating
+the manifest. If a library fails to import, close the app, remove only
+runtime/installed.txt and rerun. For manual installation see README.md.
+
+Treat all scores as screening signals. See EVALUATION.md for actual errors.

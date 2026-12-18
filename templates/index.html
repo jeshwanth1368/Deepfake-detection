@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veriscope · Evidence review</title><link rel="stylesheet" href="/static/style.css"><script defer src="/static/pdf.js"></script><script defer src="/static/app.js"></script></head>
+<body>
+<header><div class="shell nav"><div class="brand"><svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 20 Q20 -8 38 20 Q20 48 2 20Z"/><circle cx="20" cy="20" r="9"/><path d="M15 20l4 4 7-9" stroke="#13ba94"/></svg>Veriscope</div>
+<nav><button id="desk" class="tab on">Analyze</button><button id="past" class="tab">History <span id="count">0</span></button></nav>
+<small class="secure">● &nbsp; On this device</small></div></header>
+<main class="shell">
+<div id="workspace">
+<div class="top"><div><div class="eyebrow">Multimodal review</div><h1>Check a claim or a file</h1><p>Review visual edits, synthetic speech and the story a post tells.</p></div><button id="demo">Try astronaut demo</button></div>
+<div class="grid">
+<form id="form"><div class="row"><h2>New analysis</h2><button class="link" type="reset" id="clear">Reset</button></div>
+<label class="drop" id="zone" for="media">
+<svg viewBox="0 0 36 36" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 23V4m-8 8 8-8 8 8M5 21v9h26v-9"/></svg><b id="filename">Choose a file or drop it here</b>
+<span>Image, video or audio · Under 80 MB</span>
+<input type="file" name="media" id="media" accept=".jpg,.jpeg,.png,.webp,.mp4,.avi,.webm,.mov,.mkv,.m4v,.flac,.m4a,.wav,.mp3,.ogg,.opus,.aac"></label>
+<div id="mediaOpts" hidden>
+<label class="check"><input type="checkbox" id="heat" name="heat" checked>Highlight sensitive regions</label>
+<label class="check" id="portraitOption"><input type="checkbox" id="portrait" name="portrait">This is a tightly cropped single face</label></div>
+<label for="claim">Claim or caption</label><textarea name="claim" id="claim" rows="2" maxlength="600" placeholder="Paste one claim in English, తెలుగు or हिंदी"></textarea>
+<div id="visualFields" hidden>
+<div id="translation" hidden><label for="caption">English visual description</label><input name="caption" id="caption" placeholder="English caption for CLIP"></div>
+<label for="alternative">Alternative English caption <span>Optional</span></label><input name="alternative" id="alternative" placeholder="A competing description of the scene"></div>
+<label for="reference">Reference passage</label>
+<textarea name="reference" id="reference" rows="3" maxlength="2500" placeholder="Paste the relevant paragraph from a reliable source."></textarea>
+<label class="check"><input type="checkbox" id="online" name="online">Search published fact checks</label>
+<div id="searchBox" hidden><p>Search terms go to Factly and Alt News. Media and reference passages stay local.</p>
+<label for="keywords">Search terms <span>Optional</span></label><input id="keywords" name="keywords" maxlength="110" placeholder="Defaults to keywords from the claim"></div>
+<label class="check"><input type="checkbox" id="remember">Save results in this browser</label>
+<button class="primary" id="run">Analyze evidence &nbsp; →</button>
+<p id="error" role="alert"></p></form>
+<section class="report" id="report">
+<div class="row"><h2>Findings</h2><div class="row" id="exports" hidden><button id="download">JSON</button><button id="pdf">Save PDF ↓</button></div></div>
+<div id="out" aria-live="polite"></div>
+</section></div></div>
+<section id="history" hidden><div class="row"><h2>Saved analyses</h2><button id="purge">Delete all</button></div>
+<p>Stored in this browser on this address. Saved reports may include text, thumbnails and search results.</p><div id="items"></div></section>
+<details class="limits"><summary>How accurate are these checks?</summary>
+<p>These small tests count correct decisions at the indicated thresholds. Results can change with the source, language, compression or generator.</p>
+<div class="metrics">
+<div class="metric">Visual model · 50% cutoff<b>25 / 40</b>FFHQ and StyleGAN faces</div>
+<div class="metric">Portrait model · 50% cutoff<b>889 / 1,168</b>Square FFHQ and StyleGAN faces</div>
+<div class="metric">Voice model · 20% cutoff<b>31 / 50</b>13 of 25 fake clips flagged, 7 false alarms</div></div>
+<p>No overall accuracy has been established for videos, captions or claims. See EVALUATION.md for methods and limitations.</p>
+</details>
+<footer>Veriscope 2.0 &nbsp; / &nbsp; Research demo · Scores can be wrong. Check original sources before sharing or making decisions.</footer>
+</main>
+<template id="empty">
+<div class="radar"><svg viewBox="0 0 160 130" width="147" fill="none" stroke="#7c99cc"><circle cx="80" cy="65" r="59"/><circle cx="80" cy="65" r="44"/><circle cx="80" cy="65" r="29"/><circle cx="80" cy="65" r="14"/><path d="M10 65h140M80 0v130M80 65l45-38" stroke="#275eea" stroke-width="1.6"/><circle cx="112" cy="38" r="4.5" fill="#174feb" stroke="white"/><circle cx="56" cy="84" r="5.5" fill="#00a67f" stroke="white"/></svg><h3>Ready for evidence</h3>
+<p>Choose a file, or pair a claim with a passage or an online search.</p></div>
+<div class="guide"><b>01</b><div><strong>Visual screening</strong><p>Inspect images or up to ten video frames and compare English captions.</p></div></div>
+<div class="guide"><b>02</b><div><strong>Voice screening</strong><p>Review English speech in a recording or video. Up to four windows from the first minute.</p></div></div>
+<div class="guide"><b>03</b><div><strong>Source comparison</strong><p>Check a claim against a passage or review related articles. Hindi and Telugu support is experimental.</p></div></div>
+</template>
+</body></html>
