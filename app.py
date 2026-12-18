@@ -1,6 +1,15 @@
 """Veriscope 2. Local single-user review tool."""
 import hashlib, os, threading, webbrowser, sys, datetime, time
 from pathlib import Path
+try:
+    import spaces
+    from spaces.zero import zerogpu_mode_enabled, zerogpu_startup
+    @spaces.GPU
+    def _zero_gpu_hook():
+        pass
+except ImportError:
+    zerogpu_mode_enabled=lambda:False
+    zerogpu_startup=lambda:None
 import av
 from flask import Flask, request, render_template
 from PIL import Image,ImageOps
@@ -11,7 +20,7 @@ from factcheck import lookup
 def _trusted_hosts():
     raw=os.environ.get('TRUSTED_HOSTS')
     if raw is None:
-        return None if ('PORT' in os.environ or os.environ.get('HOST')=='0.0.0.0') else ['localhost','127.0.0.1']
+        return None if ('PORT' in os.environ or 'SPACE_ID' in os.environ or os.environ.get('HOST')=='0.0.0.0') else ['localhost','127.0.0.1']
     if raw.strip()=='*':return None
     return [h.strip() for h in raw.split(',') if h.strip()]
 
@@ -31,8 +40,11 @@ def large(error):
 def privacy(response):
     response.headers['Cache-Control']='no-store'
     response.headers['Referrer-Policy']='no-referrer'
-    response.headers['X-Frame-Options']='DENY'
-    response.headers['Content-Security-Policy']="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
+    if 'SPACE_ID' in os.environ:
+        response.headers['Content-Security-Policy']="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-ancestors 'self' https://huggingface.co"
+    else:
+        response.headers['X-Frame-Options']='DENY'
+        response.headers['Content-Security-Policy']="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'"
     return response
 
 @app.post('/analyze')
@@ -110,8 +122,13 @@ def review():
 
 if __name__=='__main__':
     from werkzeug.serving import make_server
-    host=os.environ.get('HOST','0.0.0.0' if 'PORT' in os.environ else '127.0.0.1')
-    port=int(os.environ.get('PORT',5050))
+    host=os.environ.get('HOST','0.0.0.0' if ('PORT' in os.environ or 'SPACE_ID' in os.environ) else '127.0.0.1')
+    port=int(os.environ.get('PORT',os.environ.get('GRADIO_SERVER_PORT',7860 if 'SPACE_ID' in os.environ else 5050)))
+    if 'SPACE_ID' in os.environ:
+        import setup_models
+        setup_models.prepare_models()
+    if zerogpu_mode_enabled():
+        zerogpu_startup()
     try:server=make_server(host,port,app,threaded=True)
     except SystemExit:server=make_server(host,0,app,threaded=True)
     url=f'http://{host}:{server.server_port}'
